@@ -1,16 +1,8 @@
-<div align="center">
+# Season Bloom
 
-# 🌸 Season Bloom
+An interactive 3D WebGL2 cherry blossom tree sculpted from glowing typographic characters—cycling through Spring, Summer, Autumn, and Winter.
 
-**An interactive 3D WebGL2 cherry blossom tree sculpted from glowing typographic characters—cycling through Spring, Summer, Autumn, and Winter.**
-
-<a href="[https://nsxstudio.github.io/season-bloom/](https://nsxstudio.github.io/season-bloom/)">
-  <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)▶_Live_Preview-FF6347?style=for-the-badge" alt="Live Preview">
-</a>
-
-</div>
-
----
+[![Live Preview](https://img.shields.io/badge/▶_Live_Preview-FF6347?style=for-the-badge)](https://nsxstudio.github.io/season-bloom/)
 
 ## Features
 
@@ -32,10 +24,6 @@ cd season-bloom
 npx serve .
 ```
 
----
+## Author
 
-<div align="center">
-
-Built by **Nischay Soni** • **NSX Studio**
-
-</div>
+Built by **Nischay Soni** (NSX Studio)
